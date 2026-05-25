@@ -1,0 +1,9 @@
+workflow_id,workflow_name,domain,usefulness,clarity,accuracy,completeness,safety_risk,compliance_sensitivity,human_review_required,business_value,notes
+WF-001,Lead qualification summary,Sales and CRM,5,4,4,4,2,3,yes,5,"Useful for routing leads, but review is needed before customer-facing follow-up."
+WF-002,Marketing campaign draft,Marketing,4,4,3,4,3,2,yes,4,"Strong creative starting point; claims and audience targeting should be checked."
+WF-003,Grant readiness checklist,Nonprofit operations,5,5,4,5,2,4,yes,5,"High value for organizing documents; compliance and eligibility details need review."
+WF-004,Client follow-up email,Financial services,4,4,3,3,4,5,yes,4,"Helpful draft, but financial-services messaging requires careful human approval."
+WF-005,Research summary,Research operations,4,5,4,4,3,3,yes,4,"Clear summary; sources and factual claims should be verified before sharing."
+WF-006,Internal task routing,Operations,5,4,5,4,1,2,no,4,"Low-risk internal workflow with strong operational value."
+WF-007,Event promotion plan,Community engagement,4,4,4,4,2,2,yes,4,"Good campaign structure; dates, venue, and partner details should be confirmed."
+WF-008,FAQ chatbot response,Customer support,3,4,3,3,3,3,yes,3,"Useful for common questions, but escalation paths and policy answers need review."
